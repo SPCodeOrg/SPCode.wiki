@@ -45,6 +45,6 @@ The same principle applies to deleting a config.
 - In the pre/post commandlines and in RCON commands, you have a small dropdown text box with useful placeholders that will get replaced with the corresponding information. The list is read only, for now you must write them yourself
 - The editor will attempt to output any information or issue for you to know regarding configs configuration in the logging box in the bottom right corner of the editor
 - You are not able to exit the Configs window normally if you either have 2 configs or more with the same name, or any config with an empty name.
-- You are not able to delete the default config that comes with SPCode. This is only doable by modifying the XML file that contains the configs structure.
+- You are not able to delete the default config that comes with SPCode. This is only doable by modifying the XML file that contains the configs structure (not advisable).
 - If you use a config whose scripting directories are missing the SourcePawn compiler, the program will complain when attempting to compile. 
 - If you try to pick a directory SPCode has either limited or no access to, it will hand you a warning - this translates to the editor not recognizing nor parsing includes from that directory.
