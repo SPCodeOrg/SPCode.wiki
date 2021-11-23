@@ -7,6 +7,7 @@
 * [[Updating SPCode]]
 
 **Working with plugins**
+* [[Writing plugins]]
 * [[Compiling plugins]]
 * [[Finding compilation errors]]
 * [[Copying plugins]]
