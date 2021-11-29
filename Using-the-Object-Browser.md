@@ -10,7 +10,7 @@ Lastly, you have the `Refresh Object Browser` and `Expand/Collapse All Directori
 
 ### Manipulaing items
 
-To open a file, double click on it.
+To load a file into the editor, double click on it.
 You can also right click on any item to open a context menu which will allow you to rename files, go to their directories and delete them. If you right click on a compiled plugin, you will have the option to decompile it.
 
 * ![](https://i.imgur.com/UZ5FajO.png)
