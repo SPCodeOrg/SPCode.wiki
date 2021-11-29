@@ -46,5 +46,5 @@ The same principle applies for deleting a config.
 - The editor will attempt to output any information or issue for you to know regarding configs configuration in the logging box in the bottom right corner of the editor
 - You are not able to exit the Configs window normally if you either have 2 configs or more with the same name, or any config with an empty name.
 - You are not able to delete the default config that comes with SPCode. This is only doable by modifying the XML file that contains the configs structure (not advisable).
-- If you use a config whose scripting directories are missing the SourcePawn compiler, the program will complain when attempting to compile. 
-- If you try to pick a directory SPCode has either limited or no access to, it will hand you a warning - this translates to the editor not recognizing nor parsing includes from that directory.
+- If you use a config whose scripting directories are missing the SourcePawn compiler, the program will show an error when trying to compile a script. 
+- If you add a scripting directory SPCode has either limited or no access to, it will warn you about not being able to parse the includes from that directory, which translates to them not being part of autocomplete, or not being included for compilation (which will throw an error).
