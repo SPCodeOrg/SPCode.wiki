@@ -14,4 +14,4 @@ Or, if it's a **Counter Strike: Source** server:
 
 You can get specific info about this in the wiki article linked earlier.
 
-After setting up those 2 basic items, hitting the default server start key (F9) should start your server right away.
+After setting up those 2 basic items, hitting the default server start hotkey ``F9`` should start your server right away.
