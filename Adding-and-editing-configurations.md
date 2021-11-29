@@ -13,7 +13,7 @@ Hitting **Edit configurations** leads you to the Configs window. Here you can ad
 ### Adding and deleting configs
 
 To add a config, press **New** at the top left corner to create a new config. Make sure to select it in the configs list box to edit it properly. <br>
-The same principle applies to deleting a config.
+The same principle applies for deleting a config.
 
 ### The inner parts explained
 
