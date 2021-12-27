@@ -1,6 +1,6 @@
 With SPCode, you can start a srcds server for you to easily prepare your testing environment. [Visit the AlliedModders wiki](https://wiki.alliedmods.net/Setting_up_a_Source_Dedicated_Server_(Windows)) to learn how to prepare your own Source Dedicated Server.
 
-Before starting it, set up the required server information. Head to ´Configurations´ -> ´Edit Configurations´.
+Before starting it, set up the required server information. Head to `Configurations` -> ``Edit Configurations``.
 
 ![](https://i.imgur.com/T6d2FAL.png)
 
